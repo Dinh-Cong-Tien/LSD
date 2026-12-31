@@ -190,7 +190,7 @@ export default function App() {
     ['review', `Câu đã làm sai (${wrong.size})`],
   ];
   return (
-    <div className="wrap">
+    <div className={'wrap' + (page === 'theory' ? ' wide' : '')}>
       <header>
         <h1>Ôn tập Lịch sử Đảng Cộng sản Việt Nam</h1>
         <p className="muted">{QUESTIONS.length} câu trắc nghiệm, chia theo 3 chương · mỗi câu giải thích cả 4 phương án.</p>
