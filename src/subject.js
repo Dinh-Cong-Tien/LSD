@@ -1,6 +1,6 @@
 // Thông tin riêng của môn Lịch sử Đảng Cộng sản Việt Nam
 import { CHAPTERS } from './chapters';
-import FORMULAS from './data/formulas.json';
+import { FORMULAS } from './data/formulas.js';
 
 export default {
   key: 'lsd-on-v2',
